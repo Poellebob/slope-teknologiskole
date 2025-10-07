@@ -1,0 +1,62 @@
+[orchestration type="OScript" load_steps=6 format=3 uid="uid://ss8q0gtnpmdl"]
+
+[obj type="OScriptFunction" id="OScriptFunction_ch6tq"]
+guid = "C723BA72-2BE0-4995-A59D-B83C5DFD0D57"
+method = {
+"name": &"_on_area_3d_body_entered",
+"args": [{
+"name": &"body",
+"type": 24,
+"class_name": &"Node3D"
+}]
+}
+id = 0
+
+[obj type="OScriptGraph" id="OScriptGraph_8aqai"]
+graph_name = &"EventGraph"
+zoom = 0.909091
+flags = 8
+nodes = Array[int]([0, 1])
+functions = Array[int]([0])
+
+[obj type="OScriptNodeEvent" id="OScriptNodeEvent_5b4kg"]
+function_id = "C723BA72-2BE0-4995-A59D-B83C5DFD0D57"
+id = 0
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}, {
+"pin_name": &"body",
+"type": 24,
+"dir": 1,
+"flags": 2,
+"target_class": "Node3D"
+}])
+
+[obj type="OScriptNodeEmitSignal" id="OScriptNodeEmitSignal_ch6tq"]
+signal_name = "hlavVejs"
+id = 1
+position = Vector2(360, 0)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptSignal" id="OScriptSignal_5b4kg"]
+method = {
+"name": &"hlavVejs"
+}
+signal_name = &"hlavVejs"
+
+[resource]
+base_type = &"StaticBody3D"
+functions = Array[OScriptFunction]([SubResource("OScriptFunction_ch6tq")])
+signals = Array[OScriptSignal]([SubResource("OScriptSignal_5b4kg")])
+connections = Array[int]([0, 0, 1, 0])
+nodes = Array[OScriptNode]([SubResource("OScriptNodeEvent_5b4kg"), SubResource("OScriptNodeEmitSignal_ch6tq")])
+graphs = Array[OScriptGraph]([SubResource("OScriptGraph_8aqai")])

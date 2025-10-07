@@ -1,0 +1,10 @@
+[orchestration type="OScript" load_steps=2 format=3 uid="uid://b2gtqnwxn2qxm"]
+
+[obj type="OScriptGraph" id="OScriptGraph_h2bm4"]
+graph_name = &"EventGraph"
+zoom = 0.466507
+flags = 8
+
+[resource]
+base_type = &"Node3D"
+graphs = Array[OScriptGraph]([SubResource("OScriptGraph_h2bm4")])

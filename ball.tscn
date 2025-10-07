@@ -1,0 +1,24 @@
+[gd_scene load_steps=5 format=3 uid="uid://pf7s384la5ue"]
+
+[ext_resource type="Script" uid="uid://nog3lifc2pec" path="res://scripts/player.torch" id="1_41u45"]
+[ext_resource type="PackedScene" uid="uid://c74fypba4map6" path="res://ball.glb" id="1_x8fbi"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_x8fbi"]
+rough = true
+bounce = 0.12
+absorbent = true
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_noarx"]
+radius = 1.0
+
+[node name="Player" type="RigidBody3D"]
+collision_layer = 2
+mass = 3.0
+physics_material_override = SubResource("PhysicsMaterial_x8fbi")
+script = ExtResource("1_41u45")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("SphereShape3D_noarx")
+
+[node name="ball" parent="." instance=ExtResource("1_x8fbi")]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 0, 0, 0)

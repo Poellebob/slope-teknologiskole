@@ -1,0 +1,26 @@
+[gd_scene load_steps=5 format=3 uid="uid://bbcyy4g4vwqld"]
+
+[ext_resource type="Script" uid="uid://b2gtqnwxn2qxm" path="res://scripts/master.torch" id="1_8aqai"]
+[ext_resource type="PackedScene" uid="uid://pf7s384la5ue" path="res://ball.tscn" id="2_h2bm4"]
+[ext_resource type="Script" uid="uid://hn4dbcsbuulu" path="res://scripts/camera.torch" id="3_h2bm4"]
+[ext_resource type="PackedScene" uid="uid://dpg8qxqwqbxkv" path="res://bane.tscn" id="4_8aqai"]
+
+[node name="Node3D" type="Node3D"]
+script = ExtResource("1_8aqai")
+
+[node name="Player" parent="." instance=ExtResource("2_h2bm4")]
+transform = Transform3D(0.999999, -0.00010058, -0.00102004, 0.000106627, 0.999982, 0.00593342, 0.00101942, -0.00593352, 0.999982, 0, 0, 0)
+StyreKraft = 30.0
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -0.308253, 0.951304, 0, -0.951304, -0.308253, 0, 200, 0)
+light_energy = 2.081
+
+[node name="Camera3D" type="Camera3D" parent="." node_paths=PackedStringArray("follow")]
+transform = Transform3D(-0.999995, 0.00105603, -0.00308096, -4.03792e-05, 0.941881, 0.335947, 0.00325667, 0.335945, -0.941876, 0, 8.26361, -9.21421)
+current = true
+script = ExtResource("3_h2bm4")
+follow = NodePath("../Player")
+
+[node name="Bane" parent="." instance=ExtResource("4_8aqai")]
+transform = Transform3D(1, 0, 0, 0, 0.859219, -0.511608, 0, 0.511608, 0.859219, 0, 0, -13.7663)
