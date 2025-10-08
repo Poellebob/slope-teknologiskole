@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bh8drkdo4jbkx"
-path="res://.godot/imported/deathbrick.glb-2cf87e63ab7853742fffdad38f49fe06.scn"
+path="res://.godot/imported/deathbrick.glb-f2c7354ca2db926d969bd85470403175.scn"
 
 [deps]
 
-source_file="res://deathbrick.glb"
-dest_files=["res://.godot/imported/deathbrick.glb-2cf87e63ab7853742fffdad38f49fe06.scn"]
+source_file="res://assets/deathbrick.glb"
+dest_files=["res://.godot/imported/deathbrick.glb-f2c7354ca2db926d969bd85470403175.scn"]
 
 [params]
 
@@ -35,10 +35,16 @@ import_script/path=""
 _subresources={
 "nodes": {
 "PATH:Cube": {
-"generate/physics": true,
+"physics/body_type": 2,
 "physics/layer": 4,
 "physics/mask": 0,
 "physics/shape_type": 1
+},
+"PATH:Hitbox": {
+"generate/physics": true,
+"physics/body_type": 2,
+"physics/layer": 4,
+"physics/mask": 0
 }
 }
 }

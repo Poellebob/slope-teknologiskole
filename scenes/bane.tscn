@@ -1,0 +1,37 @@
+[gd_scene load_steps=6 format=3 uid="uid://dpg8qxqwqbxkv"]
+
+[ext_resource type="Script" uid="uid://6ut02n2d1jbf" path="res://scripts/bane.gd" id="1_busva"]
+[ext_resource type="PackedScene" uid="uid://cmxveh45fuse5" path="res://obstecles/up_ned.tscn" id="2_onnen"]
+[ext_resource type="PackedScene" uid="uid://c550uv80waywr" path="res://scenes/plane.tscn" id="2_sw6oj"]
+[ext_resource type="PackedScene" uid="uid://b3ksl1b2diivm" path="res://obstecles/sideside.tscn" id="3_onnen"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_e0tkr"]
+size = Vector3(200, 10, 2000)
+
+[node name="Bane" type="Node3D"]
+script = ExtResource("1_busva")
+obstecles = Array[PackedScene]([ExtResource("2_onnen"), ExtResource("3_onnen")])
+
+[node name="Plane1" parent="." instance=ExtResource("2_sw6oj")]
+
+[node name="Area3D2" type="Area3D" parent="Plane1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -20, 1000)
+collision_layer = 4
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Plane1/Area3D2"]
+shape = SubResource("BoxShape3D_e0tkr")
+
+[node name="Plane2" parent="." instance=ExtResource("2_sw6oj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2000)
+
+[node name="Area3D2" type="Area3D" parent="Plane2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -20, 1000)
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Plane2/Area3D2"]
+shape = SubResource("BoxShape3D_e0tkr")
+
+[connection signal="hlavVejs" from="Plane1" to="." method="_on_plane_1_hlav_vejs"]
+[connection signal="hlavVejs" from="Plane2" to="." method="_on_plane_2_hlav_vejs"]

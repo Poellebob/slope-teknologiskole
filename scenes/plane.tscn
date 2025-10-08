@@ -1,7 +1,7 @@
 [gd_scene load_steps=6 format=3 uid="uid://c550uv80waywr"]
 
 [ext_resource type="Script" uid="uid://ss8q0gtnpmdl" path="res://scripts/plane.torch" id="1_dpar4"]
-[ext_resource type="PackedScene" uid="uid://dyxahk3ritba8" path="res://plane.glb" id="1_s46f0"]
+[ext_resource type="PackedScene" uid="uid://dyxahk3ritba8" path="res://assets/plane.glb" id="1_s46f0"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_s46f0"]
 rough = true

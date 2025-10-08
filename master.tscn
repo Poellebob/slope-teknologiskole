@@ -1,16 +1,15 @@
 [gd_scene load_steps=5 format=3 uid="uid://bbcyy4g4vwqld"]
 
 [ext_resource type="Script" uid="uid://b2gtqnwxn2qxm" path="res://scripts/master.torch" id="1_8aqai"]
-[ext_resource type="PackedScene" uid="uid://pf7s384la5ue" path="res://ball.tscn" id="2_h2bm4"]
+[ext_resource type="PackedScene" uid="uid://pf7s384la5ue" path="res://scenes/ball.tscn" id="2_h2bm4"]
 [ext_resource type="Script" uid="uid://hn4dbcsbuulu" path="res://scripts/camera.torch" id="3_h2bm4"]
-[ext_resource type="PackedScene" uid="uid://dpg8qxqwqbxkv" path="res://bane.tscn" id="4_8aqai"]
+[ext_resource type="PackedScene" uid="uid://dpg8qxqwqbxkv" path="res://scenes/bane.tscn" id="4_8aqai"]
 
 [node name="Node3D" type="Node3D"]
 script = ExtResource("1_8aqai")
 
 [node name="Player" parent="." instance=ExtResource("2_h2bm4")]
 transform = Transform3D(0.999999, -0.00010058, -0.00102004, 0.000106627, 0.999982, 0.00593342, 0.00101942, -0.00593352, 0.999982, 0, 0, 0)
-StyreKraft = 30.0
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, -0.308253, 0.951304, 0, -0.951304, -0.308253, 0, 200, 0)

@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://c74fypba4map6"
-path="res://.godot/imported/ball.glb-6446586dcd5200c756eb450c85e79d85.scn"
+uid="uid://dyxahk3ritba8"
+path="res://.godot/imported/plane.glb-dcb7401d25cc730e356d57a3717c688a.scn"
 
 [deps]
 
-source_file="res://ball.glb"
-dest_files=["res://.godot/imported/ball.glb-6446586dcd5200c756eb450c85e79d85.scn"]
+source_file="res://assets/plane.glb"
+dest_files=["res://.godot/imported/plane.glb-dcb7401d25cc730e356d57a3717c688a.scn"]
 
 [params]
 
@@ -22,7 +22,7 @@ nodes/use_node_type_suffixes=true
 meshes/ensure_tangents=true
 meshes/generate_lods=true
 meshes/create_shadow_meshes=true
-meshes/light_baking=1
+meshes/light_baking=3
 meshes/lightmap_texel_size=0.2
 meshes/force_disable_compression=false
 skins/use_named_skins=true

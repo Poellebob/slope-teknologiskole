@@ -37,7 +37,7 @@ pin_data = Array[Dictionary]([{
 [obj type="OScriptNodeEmitSignal" id="OScriptNodeEmitSignal_ch6tq"]
 signal_name = "hlavVejs"
 id = 1
-position = Vector2(360, 0)
+position = Vector2(460, 0)
 pin_data = Array[Dictionary]([{
 "pin_name": &"ExecIn",
 "flags": 4

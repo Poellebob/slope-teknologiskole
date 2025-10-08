@@ -15,11 +15,20 @@ run/main_scene="uid://bbcyy4g4vwqld"
 config/features=PackedStringArray("4.4")
 config/icon="res://icon.svg"
 
+[autoload]
+
+Global="*res://global.gd"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/gdserial/plugin.cfg")
+
+[layer_names]
+
+3d_physics/layer_1="ground"
+3d_physics/layer_2="player"
+3d_physics/layer_3="death"
+
 [orchestrator]
 
 settings/notify_about_pre-releases=false
-
-[rendering]
-
-renderer/rendering_method="gl_compatibility"
-renderer/rendering_method.mobile="gl_compatibility"
